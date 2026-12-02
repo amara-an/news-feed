@@ -8,10 +8,11 @@ on:
     paths:
       - '.github/workflows/collect.yml'
       - 'src/import-cloudflare.mjs'
+      - 'src/korean-parts.mjs'
       - 'src/fetch-cloudflare.mjs'
       - 'docs/app.js'
       - 'docs/data/en.json'
-      - 'docs/data/ko.json'
+      - 'docs/data/ko*.json'
 permissions:
   contents: write
   pages: write
@@ -39,7 +40,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/en.json docs/data/ko.json
+          git add docs/data/en.json docs/data/ko*.json
           if ! git diff --cached --quiet; then
             git commit -m "Mirror Cloudflare academic articles"
             git push

@@ -7,7 +7,7 @@
 import fs from "node:fs/promises";
 
 const EN_PATH = "docs/data/en.json";
-const KO_PATH = "docs/data/ko.json";
+import {readKorean,writeManifest,encode} from "./korean-parts.mjs";
 const DAY = 86400000;
 const now = Date.now();
 const retentionDays = 30;
@@ -94,7 +94,8 @@ if(input.length>=100) {
 }
 console.log("First item keys: "+Object.keys(input[0]).join(", "));
 const existing=await readData(EN_PATH);
-const ko=await readData(KO_PATH);
+const parts=await readKorean();
+const ko={articles:parts.flatMap(p=>p.data.articles)};
 const translatedKeys=new Set(ko.articles.map(a=>a.key));
 const articles=existing.articles.filter(a=>!translatedKeys.has(a.key)&&Date.parse(a.collected_at||a.added_at||a.published_at)>=cutoff);
 const keys=new Set(),urls=new Set(),dois=new Set(),titles=new Set();
@@ -122,5 +123,6 @@ await fs.mkdir("docs/data",{recursive:true});
 const enChanged=JSON.stringify(existing.articles)!==JSON.stringify(articles);
 const koChanged=JSON.stringify(ko.articles)!==JSON.stringify(keptKO);
 if(enChanged)await fs.writeFile(EN_PATH,JSON.stringify({version:2,updated_at:new Date(now).toISOString(),articles},null,2)+"\n");
-if(koChanged)await fs.writeFile(KO_PATH,JSON.stringify({version:2,updated_at:new Date(now).toISOString(),articles:keptKO},null,2)+"\n");
+for(const p of parts){const kept=p.data.articles.filter(a=>Date.parse(a.collected_at||a.added_at||a.published_at)>=cutoff);if(kept.length!==p.data.articles.length)await fs.writeFile("docs/data/"+p.name,encode({...p.data,updated_at:new Date(now).toISOString(),articles:kept}));}
+await writeManifest(parts);
 console.log(JSON.stringify({result:"success",cloudflare_input:input.length,added,already_present:ignored,invalid,retained_en:articles.length,retained_ko:keptKO.length,new_by_source:counts},null,2));

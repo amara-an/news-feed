@@ -1,5 +1,5 @@
 const isKO = document.documentElement.lang === 'ko';
-const endpoint = '../data/' + (isKO ? 'ko' : 'en') + '.json';
+let endpoint = '../data/' + (isKO ? 'ko' : 'en') + '.json';
 const L = isKO ? {
   title:'학술 피드',count:'번역 기사',empty:'아직 게시된 번역 기사가 없습니다.',
   updated:'마지막 갱신',all:'전체'
@@ -62,6 +62,18 @@ function render() {
 }
 async function load() {
   try {
+    if(isKO){
+      const manifest=await fetch('../data/ko-index.json',{cache:'no-store'});
+      if(!manifest.ok)throw new Error('Archive index HTTP '+manifest.status);
+      const {files}=await manifest.json();
+      const requested=new URLSearchParams(location.search).get('file');
+      const file=files.includes(requested)?requested:files[0];
+      endpoint='../data/'+file;
+      const nav=document.createElement('nav');
+      nav.setAttribute('aria-label','한국어 피드 보관 파일');
+      files.forEach((name,i)=>{const a=document.createElement('a');a.href='?file='+encodeURIComponent(name);a.textContent=' '+(i+1)+'번 파일 ';if(name===file)a.setAttribute('aria-current','page');nav.append(a);});
+      el('filters').before(nav);
+    }
     const response=await fetch(endpoint,{cache:'no-store'});
     if(!response.ok)throw new Error('HTTP '+response.status);
     const data=await response.json();

@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'docs/data/ko.json'
+      - 'docs/data/ko*.json'
       - 'docs/app.js'
       - 'docs/style.css'
       - 'docs/index.html'
