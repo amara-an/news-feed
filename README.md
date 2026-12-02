@@ -5,8 +5,10 @@
 ## 구성
 - 자료: Nature, Nature Human Behaviour, arXiv AI
 - Cloudflare Workers: 매일 01:00 KST, 출처별 신규 최대 20건 수집. 전체 기사는 GitHub로 넘기기 위해 3일만 보관하며, 중복 방지 식별자만 30일 유지
-- GitHub Actions: 매일 02:00 KST, **공개된 Cloudflare JSON API**에서 이미 수집한 영문 기사를 가져와 `docs/data/en.json`에 저장하고 GitHub Pages 배포
-- 보관 기간: 영문·한국어 기사 모두 최근 30일
+- GitHub Actions: 매일 03:17 KST, **공개된 Cloudflare JSON API**에서 이미 수집한 영문 기사를 가져와 `docs/data/en.json`에 저장하고 GitHub Pages 배포
+- 영문판은 미번역 대기열이다. 한국어판에 저장된 key의 영문 항목 전체를 삭제하고 재수집하지 않는다. 빈 대기열은 정상 상태다.
+- 보관 기간: 미번역 영문·한국어 기사 모두 최근 30일
+- 한국어 번역 커밋 후 수집 워크플로가 영문 대기열을 정리하며, Pages 배포 전 artifact 등록을 위해 15초 대기한다.
 - ChatGPT 예약 확인: 매일 04:00 KST, 신규 미번역 기사를 확인하고 사용자에게 번역·게시 승인 요청
 - **사용자 승인 후에만** ChatGPT 일반 대화에서 신규 기사를 한국어로 번역해 `docs/data/ko.json`에 게시. 별도 OpenAI API 사용 없음
 
