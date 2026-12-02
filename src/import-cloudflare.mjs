@@ -95,7 +95,8 @@ if(input.length>=100) {
 console.log("First item keys: "+Object.keys(input[0]).join(", "));
 const existing=await readData(EN_PATH);
 const ko=await readData(KO_PATH);
-const articles=existing.articles.filter(a=>Date.parse(a.collected_at||a.added_at||a.published_at)>=cutoff);
+const translatedKeys=new Set(ko.articles.map(a=>a.key));
+const articles=existing.articles.filter(a=>!translatedKeys.has(a.key)&&Date.parse(a.collected_at||a.added_at||a.published_at)>=cutoff);
 const keys=new Set(),urls=new Set(),dois=new Set(),titles=new Set();
 function remember(a) {
   if(a.key)keys.add(a.key);
@@ -103,6 +104,7 @@ function remember(a) {
   if(a.doi)dois.add(a.doi);
   if(a.title)titles.add(a.title_key||titleKey(a.title));
 }
+ko.articles.forEach(remember);
 articles.forEach(remember);
 let added=0,ignored=0,invalid=0;
 const counts={};
@@ -113,7 +115,7 @@ for(const rawArticle of input) {
   articles.push(a);remember(a);added++;
   counts[a.source]=(counts[a.source]||0)+1;
 }
-if(added===0 && articles.length===0)throw new Error("No valid records after parsing. Refusing empty publication.");
+if(invalid===input.length)throw new Error("No valid records after parsing. Refusing empty publication.");
 articles.sort((a,b)=>b.published_at.localeCompare(a.published_at));
 const keptKO=ko.articles.filter(a=>Date.parse(a.collected_at||a.added_at||a.published_at)>=cutoff);
 await fs.mkdir("docs/data",{recursive:true});
