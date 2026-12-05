@@ -78,7 +78,15 @@ async function load() {
     if(!response.ok)throw new Error('HTTP '+response.status);
     const data=await response.json();
     articles=(data.articles||[]).slice().sort((a,b)=>b.published_at.localeCompare(a.published_at));
-    el('status').textContent=articles.length+' '+L.count+' · '+L.updated+': '+(data.updated_at?new Date(data.updated_at).toLocaleString(isKO?'ko-KR':'en-GB',{timeZone:'Asia/Seoul'}):'-')+' · 30 days';
+    const confirmation = !isKO && /^\d{4}-\d{2}-\d{2}$/.test(data.translation_confirmed_on ?? '')
+      ? data.translation_confirmed_on + ' 번역 확인' : '';
+    if (confirmation && articles.length === 0) {
+      el('status').textContent = confirmation;
+      el('filters').replaceChildren();
+      el('feed').replaceChildren();
+      return;
+    }
+    el('status').textContent=(confirmation ? confirmation + ' · ' : '')+articles.length+' '+L.count+' · '+L.updated+': '+(data.updated_at?new Date(data.updated_at).toLocaleString(isKO?'ko-KR':'en-GB',{timeZone:'Asia/Seoul'}):'-')+' · 30 days';
     render();
   } catch(e) {el('status').textContent='Error: '+e.message;}
 }
