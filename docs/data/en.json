@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-05T23:02:22.807Z",
+  "updated_at": "2026-12-07T00:14:46.398Z",
   "articles": [
     {
       "key": "url:https://archaeology.org/news/2026/12/04/celtic-iron-ingots-analyzed/",
@@ -301,6 +301,66 @@
       "category": "Natural Sciences",
       "published_at": "2026-11-20T08:00:00.000Z",
       "collected_at": "2026-12-05T16:00:48.479Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2634306123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2634306123?af=R",
+      "doi": "10.1073/pnas.2634306123",
+      "title": "Reply to Kochiyama et al.: Extensive inferred overlap in cognitive abilities complicates evolutionary models of Neanderthal replacement",
+      "title_key": "replytokochiyamaetalextensiveinferredoverlapincognitiveabilitiescomplicatesevolutionarymodelsofneanderthalreplacement",
+      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026. <br/>",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-11-20T08:00:00.000Z",
+      "collected_at": "2026-12-06T16:00:48.686Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2634376123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2634376123?af=R",
+      "doi": "10.1073/pnas.2634376123",
+      "title": "Enzyme–substrate complexes in celiac disease and rheumatoid arthritis: Which is the hapten, which is the carrier?",
+      "title_key": "enzymesubstratecomplexesinceliacdiseaseandrheumatoidarthritiswhichisthehaptenwhichisthecarrier",
+      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026. <br/>",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-11-20T08:00:00.000Z",
+      "collected_at": "2026-12-06T16:00:48.686Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2525610123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2525610123?af=R",
+      "doi": "10.1073/pnas.2525610123",
+      "title": "Vessel noise pollution offsets marine mammal energy budgets",
+      "title_key": "vesselnoisepollutionoffsetsmarinemammalenergybudgets",
+      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026. <br/>SignificanceVessel noise is a pervasive and growing threat to marine life, yet its biological consequences remain poorly quantified. Using long-term acoustic and biologging data from wild harbor porpoises, we present direct data-driven estimates of ...",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-11-16T08:00:00.000Z",
+      "collected_at": "2026-12-06T16:00:48.686Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2606084123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2606084123?af=R",
+      "doi": "10.1073/pnas.2606084123",
+      "title": "Coupled human–cattle mobility shaped the socioeconomic landscapes of the Holocene Middle Nile Valley",
+      "title_key": "coupledhumancattlemobilityshapedthesocioeconomiclandscapesoftheholocenemiddlenilevalley",
+      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026. <br/>SignificanceIn this research, we integrate archaeological, zooarchaeological, and strontium isotope data from human and cattle remains to shed light on mobility patterns over the last 10,000 y in the Middle Nile Valley. Our study documents the correlation ...",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-11-16T08:00:00.000Z",
+      "collected_at": "2026-12-06T16:00:48.686Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2624837123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2624837123?af=R",
+      "doi": "10.1073/pnas.2624837123",
+      "title": "A Neandertal-derived genetic variant reduces occipital brain volume in present-day humans",
+      "title_key": "aneandertalderivedgeneticvariantreducesoccipitalbrainvolumeinpresentdayhumans",
+      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026. <br/>SignificanceA segment of DNA inherited from Neandertals upstream of the geneDAAM1is associated with a reduction of occipital lobe volume by approximately 0.85 cm³ per copy in present-day humans. It is also associated with a reduction in schizophrenia ...",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-11-16T08:00:00.000Z",
+      "collected_at": "2026-12-06T16:00:48.686Z"
     }
   ],
   "translation_confirmed_on": "2026-12-06"
