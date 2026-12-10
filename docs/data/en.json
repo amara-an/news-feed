@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-10T01:21:15.708Z",
+  "updated_at": "2026-12-10T01:21:45.826Z",
   "articles": [
     {
       "key": "url:https://arxiv.org/abs/2612.11821",
@@ -288,6 +288,18 @@
       "source": "LSE Blogs",
       "category": "Social Sciences",
       "published_at": "2026-12-08T12:24:10.000Z",
+      "collected_at": "2026-12-09T16:00:48.786Z"
+    },
+    {
+      "key": "doi:10.1073/iti4926123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/iti4926123?af=R",
+      "doi": "10.1073/iti4926123",
+      "title": "In This Issue",
+      "title_key": "inthisissue",
+      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. <br/>",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-12-08T08:00:00.000Z",
       "collected_at": "2026-12-09T16:00:48.786Z"
     },
     {
