@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-14T01:03:45.189Z",
+  "updated_at": "2026-12-14T01:04:15.682Z",
   "articles": [
     {
       "key": "doi:10.1073/pnas.2630325123",
@@ -51,5 +51,5 @@
       "collected_at": "2026-12-13T16:00:48.369Z"
     }
   ],
-  "translation_confirmed_on": "2026-12-13"
+  "translation_confirmed_on": "2026-12-14"
 }
