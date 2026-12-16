@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-16T01:08:08.126Z",
+  "updated_at": "2026-12-16T01:08:51.538Z",
   "articles": [
     {
       "key": "url:https://arxiv.org/abs/2612.19089",
@@ -387,5 +387,5 @@
       "collected_at": "2026-12-15T16:00:48.902Z"
     }
   ],
-  "translation_confirmed_on": "2026-12-15"
+  "translation_confirmed_on": "2026-12-16"
 }
