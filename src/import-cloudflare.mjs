@@ -20,6 +20,8 @@ const sources = new Map([
   ["arxiv cs.ai", { name:"arXiv AI", category:"AI·컴퓨터" }]
 ]);
 const normalizeText = value => String(value ?? "").replace(/\s+/g," ").trim();
+// Exclude the quant-ph feed only, not quantum topics from other sources.
+const excludedSource = value => /^(?:arxiv[\s:./-]+)?(?:quant[\s-]*ph|quantum[\s-]+physics)$/i.test(normalizeText(value));
 const titleKey = s => normalizeText(s).normalize("NFKC").toLowerCase()
   .replace(/[^\p{L}\p{N}]/gu,"").slice(0,350);
 function normalizeURL(value) {
@@ -97,7 +99,7 @@ const existing=await readData(EN_PATH);
 const parts=await readKorean();
 const ko={articles:parts.flatMap(p=>p.data.articles)};
 const translatedKeys=new Set(ko.articles.map(a=>a.key));
-const articles=existing.articles.filter(a=>!translatedKeys.has(a.key)&&Date.parse(a.collected_at||a.added_at||a.published_at)>=cutoff);
+const articles=existing.articles.filter(a=>!excludedSource(a.source)&&!translatedKeys.has(a.key)&&Date.parse(a.collected_at||a.added_at||a.published_at)>=cutoff);
 const keys=new Set(),urls=new Set(),dois=new Set(),titles=new Set();
 function remember(a) {
   if(a.key)keys.add(a.key);
@@ -107,9 +109,10 @@ function remember(a) {
 }
 ko.articles.forEach(remember);
 articles.forEach(remember);
-let added=0,ignored=0,invalid=0;
+let added=0,ignored=0,invalid=0,excluded=0;
 const counts={};
 for(const rawArticle of input) {
+  if(excludedSource(rawArticle?.source || rawArticle?.feed || rawArticle?.journal)){excluded++;continue;}
   const a=toArticle(rawArticle);
   if(!a){invalid++;continue;}
   if(keys.has(a.key)||urls.has(a.url)||(a.doi&&dois.has(a.doi))||titles.has(a.title_key)){ignored++;continue;}
@@ -125,4 +128,4 @@ const koChanged=JSON.stringify(ko.articles)!==JSON.stringify(keptKO);
 if(enChanged)await fs.writeFile(EN_PATH,JSON.stringify({...existing,version:2,updated_at:new Date(now).toISOString(),articles},null,2)+"\n");
 for(const p of parts){const kept=p.data.articles.filter(a=>Date.parse(a.collected_at||a.added_at||a.published_at)>=cutoff);if(kept.length!==p.data.articles.length)await fs.writeFile("docs/data/"+p.name,encode({...p.data,updated_at:new Date(now).toISOString(),articles:kept}));}
 await writeManifest(parts);
-console.log(JSON.stringify({result:"success",cloudflare_input:input.length,added,already_present:ignored,invalid,retained_en:articles.length,retained_ko:keptKO.length,new_by_source:counts},null,2));
+console.log(JSON.stringify({result:"success",cloudflare_input:input.length,added,already_present:ignored,invalid,excluded,retained_en:articles.length,retained_ko:keptKO.length,new_by_source:counts},null,2));
