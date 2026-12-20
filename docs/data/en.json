@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-20T05:09:11.980Z",
+  "updated_at": "2026-12-20T21:38:20.956Z",
   "articles": [
     {
       "key": "doi:10.1073/pnas.2621327123",
@@ -37,6 +37,114 @@
       "category": "Natural Sciences",
       "published_at": "2026-12-07T08:00:00.000Z",
       "collected_at": "2026-12-19T16:00:47.781Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2638566123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2638566123?af=R",
+      "doi": "10.1073/pnas.2638566123",
+      "title": "Correction for Tang et al., A deep learning–enabled smart garment for accurate and versatile monitoring of sleep conditions in daily life",
+      "title_key": "correctionfortangetaladeeplearningenabledsmartgarmentforaccurateandversatilemonitoringofsleepconditionsindailylife",
+      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. <br/>",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-12-07T08:00:00.000Z",
+      "collected_at": "2026-12-20T16:00:48.813Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2638594123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2638594123?af=R",
+      "doi": "10.1073/pnas.2638594123",
+      "title": "Reply to Aguiar: The timing and frequency of boosts support immune-mediated protection",
+      "title_key": "replytoaguiarthetimingandfrequencyofboostssupportimmunemediatedprotection",
+      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. <br/>",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-12-07T08:00:00.000Z",
+      "collected_at": "2026-12-20T16:00:48.813Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2639154123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2639154123?af=R",
+      "doi": "10.1073/pnas.2639154123",
+      "title": "Correction for Joshi et al., Polycomb Repressive Complex 2 drives flow-sensitive endothelial states underlying vascular inflammation and disease",
+      "title_key": "correctionforjoshietalpolycombrepressivecomplex2drivesflowsensitiveendothelialstatesunderlyingvascularinflammationanddisease",
+      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. <br/>",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-12-07T08:00:00.000Z",
+      "collected_at": "2026-12-20T16:00:48.813Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2535035123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2535035123?af=R",
+      "doi": "10.1073/pnas.2535035123",
+      "title": "Assessing the risk of fire-driven feedbacks in the Congo Basin",
+      "title_key": "assessingtheriskoffiredrivenfeedbacksinthecongobasin",
+      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. <br/>Increasing fire activity in the Amazon has garnered widespread scientific and media attention because of the risk it poses to the resilience of some of Earth’s most biodiverse and carbon-rich ecosystems. Satellite data also show increasing fire activity ...",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-12-04T08:00:00.000Z",
+      "collected_at": "2026-12-20T16:00:48.813Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2600085123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2600085123?af=R",
+      "doi": "10.1073/pnas.2600085123",
+      "title": "Metabolic network modeling of heterotrophic bacteria for ocean biogeochemistry",
+      "title_key": "metabolicnetworkmodelingofheterotrophicbacteriaforoceanbiogeochemistry",
+      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. <br/>Marine heterotrophic bacteria are hidden architects of Earth’s biogeochemical cycles. Through their metabolic networks, they route organic carbon toward growth, respiration, or exudation, regenerate nutrients, and regulate oxygen and carbon dioxide ...",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-12-04T08:00:00.000Z",
+      "collected_at": "2026-12-20T16:00:48.813Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2628017123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2628017123?af=R",
+      "doi": "10.1073/pnas.2628017123",
+      "title": "Genetic and epigenetic divergence among Arabidopsis thaliana Col-0 laboratory lineages since the 1950s",
+      "title_key": "geneticandepigeneticdivergenceamongarabidopsisthalianacol0laboratorylineagessincethe1950s",
+      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. <br/>SignificanceTheArabidopsisCol-0 reference accession comprises independently maintained laboratory lineages that have accumulated substantial genetic, epigenetic, and transcriptional divergence since the 1950s. Some lineages are separated by more than ...",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-12-04T08:00:00.000Z",
+      "collected_at": "2026-12-20T16:00:48.813Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2633129123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2633129123?af=R",
+      "doi": "10.1073/pnas.2633129123",
+      "title": "Cousin-marriage associations with intimate-partner violence are not generalizable and do not identify kin protection",
+      "title_key": "cousinmarriageassociationswithintimatepartnerviolencearenotgeneralizableanddonotidentifykinprotection",
+      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. <br/>",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-12-04T08:00:00.000Z",
+      "collected_at": "2026-12-20T16:00:48.813Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2635683123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2635683123?af=R",
+      "doi": "10.1073/pnas.2635683123",
+      "title": "Reply to Sonmez: The original association is stable across weighting specifications, and heterogeneity is anticipated",
+      "title_key": "replytosonmeztheoriginalassociationisstableacrossweightingspecificationsandheterogeneityisanticipated",
+      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. <br/>",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-12-04T08:00:00.000Z",
+      "collected_at": "2026-12-20T16:00:48.813Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2615690123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2615690123?af=R",
+      "doi": "10.1073/pnas.2615690123",
+      "title": "The unpoppable bubble: Suppressing drainage-induced rupture through vibration",
+      "title_key": "theunpoppablebubblesuppressingdrainageinducedrupturethroughvibration",
+      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. <br/>SignificanceBubbles rupture within seconds because gravity drains liquid from their thin films. We show that vertical substrate vibration can effectively suppress this drainage, sustaining bare bubbles for at least 72 h. The mechanism is a vibration-...",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-12-01T08:00:00.000Z",
+      "collected_at": "2026-12-20T16:00:48.813Z"
     }
   ],
   "translation_confirmed_on": "2026-12-20"
