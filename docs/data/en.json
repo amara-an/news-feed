@@ -1,7 +1,19 @@
 {
   "version": 2,
-  "updated_at": "2026-12-21T02:23:39.216Z",
+  "updated_at": "2026-12-22T00:38:12.159Z",
   "articles": [
+    {
+      "key": "url:https://blogs.lse.ac.uk/politicsandpolicy/one-electorate-two-chambers-four-peoples-what-is-burnhams-senate-for/",
+      "url": "https://blogs.lse.ac.uk/politicsandpolicy/one-electorate-two-chambers-four-peoples-what-is-burnhams-senate-for/",
+      "doi": null,
+      "title": "One electorate, two chambers, four peoples – what is Burnham’s Senate for?",
+      "title_key": "oneelectoratetwochambersfourpeopleswhatisburnhamssenatefor",
+      "summary": "Replacing the House of Lords with an elected Senate of the Nations and Regions was the most eye-catching policy proposal in Burnham’s recently published ten-year plan. Jo Murkens points out that under the current plan it’s unclear whether the Senate would replicate or rival the House of Commons, and argues for a Senate that represents … Continued The post One electorate, two chambers, four peoples – what is Burnham’s Senate for? first appeared on LSE British Politics .",
+      "source": "LSE Blogs",
+      "category": "Social Sciences",
+      "published_at": "2026-12-21T14:59:09.000Z",
+      "collected_at": "2026-12-21T16:00:48.670Z"
+    },
     {
       "key": "doi:10.1073/pnas.2621327123",
       "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2621327123?af=R",
