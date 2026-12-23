@@ -1,7 +1,19 @@
 {
   "version": 2,
-  "updated_at": "2026-12-22T00:38:12.159Z",
+  "updated_at": "2026-12-23T00:13:35.221Z",
   "articles": [
+    {
+      "key": "url:https://blogs.lse.ac.uk/politicsandpolicy/one-electorate-two-chambers-four-peoples-what-is-burnhams-senate-for/",
+      "url": "https://blogs.lse.ac.uk/politicsandpolicy/one-electorate-two-chambers-four-peoples-what-is-burnhams-senate-for/",
+      "doi": null,
+      "title": "하나의 유권자 집단, 두 의회, 네 구성국: 번햄의 상원은 무엇을 위한 것인가?",
+      "title_key": "oneelectoratetwochambersfourpeopleswhatisburnhamssenatefor",
+      "summary": "번햄이 최근 발표한 10개년 계획에서 가장 눈길을 끈 정책은 기존 영국 상원을 선출직 국가·지역 대표 상원으로 바꾸는 제안이었다. 조 머켄스는 현재 구상대로라면 새 상원이 하원을 답습할지, 하원과 경쟁할지 불분명하다고 지적하며 상원의 대표성에 관한 대안을 제시한다.",
+      "source": "LSE Blogs",
+      "category": "Social Sciences",
+      "published_at": "2026-12-21T14:59:09.000Z",
+      "collected_at": "2026-12-21T16:00:48.670Z"
+    },
     {
       "key": "doi:10.1073/pnas.2638566123",
       "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2638566123?af=R",
