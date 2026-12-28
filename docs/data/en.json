@@ -3,42 +3,6 @@
   "updated_at": "2026-12-27T22:18:36.766Z",
   "articles": [
     {
-      "key": "doi:10.1073/pnas.2626088123",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2626088123?af=R",
-      "doi": "10.1073/pnas.2626088123",
-      "title": "Peripheral viral infections ameliorate amyloid-beta pathology in an Alzheimer’s disease mouse model",
-      "title_key": "peripheralviralinfectionsameliorateamyloidbetapathologyinanalzheimersdiseasemousemodel",
-      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. <br/>SignificanceImmune responses triggered outside the brain can influence brain function, but their effects on Alzheimer’s disease-related pathology remain unclear. We found that infection with two unrelated RNA viruses reduced amyloid-beta (Aβ) plaque ...",
-      "source": "PNAS",
-      "category": "Natural Sciences",
-      "published_at": "2026-12-11T08:00:00.000Z",
-      "collected_at": "2026-12-27T16:00:47.692Z"
-    },
-    {
-      "key": "doi:10.1073/pnas.2620391123",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2620391123?af=R",
-      "doi": "10.1073/pnas.2620391123",
-      "title": "Weaving Indigenous sciences and social–ecological governance through adaptive interscientific networks",
-      "title_key": "weavingindigenoussciencesandsocialecologicalgovernancethroughadaptiveinterscientificnetworks",
-      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. <br/>Accelerating climate and biodiversity crises require governance engaging diverse scientific traditions to strengthen global adaptive capacity. Indigenous territories support much of Earth’s biodiversity, forest carbon, and ecosystem functions, yet ...",
-      "source": "PNAS",
-      "category": "Natural Sciences",
-      "published_at": "2026-12-09T08:00:00.000Z",
-      "collected_at": "2026-12-27T16:00:47.692Z"
-    },
-    {
-      "key": "doi:10.1073/pnas.2629795123",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2629795123?af=R",
-      "doi": "10.1073/pnas.2629795123",
-      "title": "Quantifying AI data center nitrogen oxide (NOx) emissions from space",
-      "title_key": "quantifyingaidatacenternitrogenoxidenoxemissionsfromspace",
-      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. <br/>AI data center power demand is spurring rapid deployment of on- and near-site natural gas turbines. The resulting nitrogen oxide (NOx) pollution is a growing concern but has not previously been quantified with atmospheric observations. Here we demonstrate ...",
-      "source": "PNAS",
-      "category": "Natural Sciences",
-      "published_at": "2026-12-08T08:00:00.000Z",
-      "collected_at": "2026-12-27T16:00:47.692Z"
-    },
-    {
       "key": "doi:10.1073/pnas.2621327123",
       "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2621327123?af=R",
       "doi": "10.1073/pnas.2621327123",
@@ -73,43 +37,7 @@
       "category": "Natural Sciences",
       "published_at": "2026-12-07T08:00:00.000Z",
       "collected_at": "2026-12-19T16:00:47.781Z"
-    },
-    {
-      "key": "doi:10.1073/pnas.2614968123",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2614968123?af=R",
-      "doi": "10.1073/pnas.2614968123",
-      "title": "Cryptic species in the dinosaur fossil record",
-      "title_key": "crypticspeciesinthedinosaurfossilrecord",
-      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. <br/>SignificanceDrawing boundaries between species is a fundamental aspect of evolutionary biology, but it can be difficult to determine when differences between fossils indicate that they belonged to different species, or whether these differences were ...",
-      "source": "PNAS",
-      "category": "Natural Sciences",
-      "published_at": "2026-12-07T08:00:00.000Z",
-      "collected_at": "2026-12-27T16:00:47.692Z"
-    },
-    {
-      "key": "doi:10.1073/pnas.2620708123",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2620708123?af=R",
-      "doi": "10.1073/pnas.2620708123",
-      "title": "Metabolic profiling identifies earliest known incense use in a monumental Neolithic stone structure in Arabia",
-      "title_key": "metabolicprofilingidentifiesearliestknownincenseuseinamonumentalneolithicstonestructureinarabia",
-      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. <br/>SignificanceThe earliest currently known use of incense in the world can now be traced back to mobile Neolithic pastoralists around 4800 BCE. The excavation of a mustatil—a monumental ritual structure—in northern Arabia, and chemical analysis of ash ...",
-      "source": "PNAS",
-      "category": "Natural Sciences",
-      "published_at": "2026-12-07T08:00:00.000Z",
-      "collected_at": "2026-12-27T16:00:47.692Z"
-    },
-    {
-      "key": "doi:10.1073/pnas.2627100123",
-      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2627100123?af=R",
-      "doi": "10.1073/pnas.2627100123",
-      "title": "Strong yet hidden changes in riverine floods across the globe",
-      "title_key": "strongyethiddenchangesinriverinefloodsacrosstheglobe",
-      "summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. <br/>SignificanceWhere are riverine floods becoming more frequent? Stream-gauge records give a fragmented, inconclusive picture, the “flood paradox” given intensifying precipitation extremes, because one location cannot represent a river network and rare ...",
-      "source": "PNAS",
-      "category": "Natural Sciences",
-      "published_at": "2026-12-07T08:00:00.000Z",
-      "collected_at": "2026-12-27T16:00:47.692Z"
     }
   ],
-  "translation_confirmed_on": "2026-12-27"
+  "translation_confirmed_on": "2026-12-28"
 }
