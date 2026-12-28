@@ -1,7 +1,79 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T22:18:36.766Z",
+  "updated_at": "2026-12-28T06:40:09.071Z",
   "articles": [
+    {
+      "key": "doi:10.1073/pnas.2627100123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2627100123?af=R",
+      "doi": "10.1073/pnas.2627100123",
+      "title": "전 세계 하천 홍수의 뚜렷하지만 드러나지 않았던 변화",
+      "title_key": "strongyethiddenchangesinriverinefloodsacrosstheglobe",
+      "summary": "하천 홍수는 어느 지역에서 더 빈번해지고 있는가? 강수 극한 현상이 심해지는 가운데 하천 수위 관측 기록은 단편적이고 명확하지 않아 이른바 홍수 역설이 나타난다. 하나의 관측 지점으로 하천망 전체를 대표할 수 없다는 문제 등이 있다. 연구는 전 세계 하천 홍수의 숨겨진 변화를 다룬다. 제공된 초록은 일부 생략되어 있다.",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-12-07T08:00:00.000Z",
+      "collected_at": "2026-12-27T16:00:47.692Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2620708123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2620708123?af=R",
+      "doi": "10.1073/pnas.2620708123",
+      "title": "대사물질 분석으로 확인한 아라비아 신석기 거석 구조물의 가장 이른 향 사용 증거",
+      "title_key": "metabolicprofilingidentifiesearliestknownincenseuseinamonumentalneolithicstonestructureinarabia",
+      "summary": "현재 알려진 세계에서 가장 이른 향 사용 사례가 기원전 약 4800년경 이동 생활을 하던 신석기 목축민에게서 확인되었다. 연구진은 아라비아 북부에 있는 기념비적 의례용 석조 구조물인 무스타틸을 발굴하고 재의 화학 분석을 실시했다. 제공된 초록은 일부 생략되어 있다.",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-12-07T08:00:00.000Z",
+      "collected_at": "2026-12-27T16:00:47.692Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2614968123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2614968123?af=R",
+      "doi": "10.1073/pnas.2614968123",
+      "title": "공룡 화석 기록 속 은폐종",
+      "title_key": "crypticspeciesinthedinosaurfossilrecord",
+      "summary": "종 사이의 경계를 구분하는 일은 진화생물학의 기본 과제다. 그러나 화석에서 발견되는 차이가 서로 다른 종을 나타내는지, 아니면 다른 원인에 의한 차이인지 판단하기가 어려울 수 있다. 연구는 공룡 화석 기록 속에서 구별하기 어려운 종의 문제를 다룬다. 제공된 초록은 일부 생략되어 있다.",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-12-07T08:00:00.000Z",
+      "collected_at": "2026-12-27T16:00:47.692Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2629795123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2629795123?af=R",
+      "doi": "10.1073/pnas.2629795123",
+      "title": "위성 관측을 통한 AI 데이터센터의 질소산화물(NOx) 배출량 정량화",
+      "title_key": "quantifyingaidatacenternitrogenoxidenoxemissionsfromspace",
+      "summary": "AI 데이터센터의 전력 수요 증가로 현장 또는 인근의 천연가스 터빈 설치가 빠르게 확대되고 있다. 그에 따른 질소산화물(NOx) 오염은 우려가 커지고 있지만 대기 관측을 통해 정량화된 바는 없었다. 연구진은 우주에서의 관측을 이용한 배출량 정량화 방법을 제시한다. 제공된 초록은 일부 생략되어 있다.",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-12-08T08:00:00.000Z",
+      "collected_at": "2026-12-27T16:00:47.692Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2620391123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2620391123?af=R",
+      "doi": "10.1073/pnas.2620391123",
+      "title": "적응형 과학 간 네트워크를 통한 원주민 과학과 사회·생태적 거버넌스의 결합",
+      "title_key": "weavingindigenoussciencesandsocialecologicalgovernancethroughadaptiveinterscientificnetworks",
+      "summary": "가속화하는 기후 및 생물다양성 위기에 대응하려면 여러 과학 전통을 포괄하는 거버넌스를 통해 전 지구적 적응 역량을 강화해야 한다. 원주민 영역은 지구 생물다양성, 산림 탄소 저장 및 생태계 기능의 상당 부분을 지탱한다. 이 연구는 원주민 과학과 사회·생태적 거버넌스를 연결하는 적응형 네트워크를 다룬다. 제공된 초록은 일부 생략되어 있다.",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "collected_at": "2026-12-27T16:00:47.692Z"
+    },
+    {
+      "key": "doi:10.1073/pnas.2626088123",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2626088123?af=R",
+      "doi": "10.1073/pnas.2626088123",
+      "title": "말초 바이러스 감염이 알츠하이머병 마우스 모델의 아밀로이드 베타 병리를 완화한다",
+      "title_key": "peripheralviralinfectionsameliorateamyloidbetapathologyinanalzheimersdiseasemousemodel",
+      "summary": "뇌 외부에서 유발된 면역 반응이 뇌 기능에 영향을 미칠 수 있지만 알츠하이머병 관련 병리에 어떤 영향을 주는지는 불분명했다. 연구진은 마우스 모델에서 서로 다른 두 RNA 바이러스 감염에 따른 아밀로이드 베타(Aβ) 플라크 감소를 관찰했다. 마우스 실험 결과이며 바이러스 감염이 사람의 알츠하이머병 치료법이라는 뜻은 아니다. 제공된 초록은 일부 생략되어 있다.",
+      "source": "PNAS",
+      "category": "Natural Sciences",
+      "published_at": "2026-12-11T08:00:00.000Z",
+      "collected_at": "2026-12-27T16:00:47.692Z"
+    },
     {
       "key": "doi:10.1073/pnas.2637488123",
       "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2637488123?af=R",
