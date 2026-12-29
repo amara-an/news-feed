@@ -1,7 +1,55 @@
 {
   "version": 2,
-  "updated_at": "2026-12-27T22:18:36.766Z",
+  "updated_at": "2026-12-29T23:40:59.073Z",
   "articles": [
+    {
+      "key": "url:https://archaeology.org/news/2026/12/28/relief-sculpture-depicts-famous-episode-from-hindu-mythology/",
+      "url": "https://archaeology.org/news/2026/12/28/relief-sculpture-depicts-famous-episode-from-hindu-mythology/",
+      "doi": null,
+      "title": "Relief Sculpture Depicts Famous Episode from Hindu Mythology",
+      "title_key": "reliefsculpturedepictsfamousepisodefromhindumythology",
+      "summary": "NAKHON RATCHASIMA, THAILAND—According to a report in Khaosod English, officials from Thailand’s regional Fine Arts […] The post Relief Sculpture Depicts Famous Episode from Hindu Mythology appeared first on Archaeology Magazine .",
+      "source": "Archaeology Magazine",
+      "category": "Archaeology",
+      "published_at": "2026-12-28T19:00:00.000Z",
+      "collected_at": "2026-12-29T16:00:47.371Z"
+    },
+    {
+      "key": "url:https://archaeology.org/news/2026/12/28/tang-dynasty-mirror-unearthed-in-japan/",
+      "url": "https://archaeology.org/news/2026/12/28/tang-dynasty-mirror-unearthed-in-japan/",
+      "doi": null,
+      "title": "Tang Dynasty Mirror Unearthed in Japan",
+      "title_key": "tangdynastymirrorunearthedinjapan",
+      "summary": "NARA PREFECTURE, JAPAN—The Asahi Shimbun reports that a bronze mirror decorated with an image of […] The post Tang Dynasty Mirror Unearthed in Japan appeared first on Archaeology Magazine .",
+      "source": "Archaeology Magazine",
+      "category": "Archaeology",
+      "published_at": "2026-12-28T18:30:00.000Z",
+      "collected_at": "2026-12-29T16:00:47.371Z"
+    },
+    {
+      "key": "url:https://archaeology.org/news/2026/12/28/large-bakery-excavated-in-armenia/",
+      "url": "https://archaeology.org/news/2026/12/28/large-bakery-excavated-in-armenia/",
+      "doi": null,
+      "title": "Large Bakery Excavated in Armenia",
+      "title_key": "largebakeryexcavatedinarmenia",
+      "summary": "YEREVAN, ARMENIA—Bread ovens, charred grains of wheat and barley, grinding stones, and large storage vessels […] The post Large Bakery Excavated in Armenia appeared first on Archaeology Magazine .",
+      "source": "Archaeology Magazine",
+      "category": "Archaeology",
+      "published_at": "2026-12-28T18:00:00.000Z",
+      "collected_at": "2026-12-29T16:00:47.371Z"
+    },
+    {
+      "key": "url:https://blogs.lse.ac.uk/politicsandpolicy/ai-and-british-politics-2026-in-review/",
+      "url": "https://blogs.lse.ac.uk/politicsandpolicy/ai-and-british-politics-2026-in-review/",
+      "doi": null,
+      "title": "AI and British politics – 2026 in review",
+      "title_key": "aiandbritishpolitics2026inreview",
+      "summary": "When Andy Burnham became Prime Minister in July, AI was far from the top of his agenda. Now, AI features prominently in the Government’s ten year plan, and the the UK’s G20 Presidency is seen as an opportunity to draw up an international agreement on AI safety. But AI has already been shaping British politics … Continued The post AI and British politics – 2026 in review first appeared on LSE British Politics .",
+      "source": "LSE Blogs",
+      "category": "Social Sciences",
+      "published_at": "2026-12-28T07:31:28.000Z",
+      "collected_at": "2026-12-29T16:00:47.371Z"
+    },
     {
       "key": "doi:10.1073/pnas.2621327123",
       "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2621327123?af=R",
